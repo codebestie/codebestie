@@ -1,50 +1,23 @@
-<img src="https://github.com/ravishankar-11/ravishankar-11/blob/main/codegif1.gif" alt="banner that says Ravishankar Kushwah - Frontend developer, Freelancer, web designer">
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e96c4c,100:e96c4c&height=200&section=header&text=Code%20Bestie&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=OSS+Maintainer+%7C+Full%20Stack%20Developer&descAlignY=60" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1000&color=E96C4C&center=true&vCenter=true&width=700&lines=Maintaining+open+source+%F0%9F%94%A7;Code+reviews+are+an+act+of+love+%E2%9D%A4%EF%B8%8F;Building%20things%20on%20the%20internet" alt="Maintainer Typing"/>
+</div>
 
-<h1 align="center">Hi 👋, I'm Code Bestie</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt="code" width="400" src="https://i.pinimg.com/originals/54/e3/7d/54e37d8074ebcde1d96c77d7b2a7f310.gif"
+## ⌨️ About Me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ravishankar-03&label=Profile%20views&color=0e75b6&style=flat" alt="ravishankar-03" /> </p>
-<!--
-<p align="left"> <a href="https://twitter.com/ravishankar1103" target="blank"><img src="https://img.shields.io/twitter/follow/ravishankar1103?logo=twitter&style=for-the-badge" alt="ravishankar1103" /></a> </p>
--->
-
-- 🔭 I’m currently working on **YouTube Channel Code Bestie**
-
-- 🌱 I’m currently learning **React Js**
-
-- 💬 Ask me about **Frontend, MERN Developer**
-
-- 📫 How to reach me **https://www.instagram.com/codebestie_/**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <!--
-<a href="https://twitter.com/ravishankar1103" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ravishankar1103" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/ravishankar-kushwah-042230223" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/ravishankar-kushwah-042230223" height="30" width="40" /></a>
-  -->
-<a href="https://instagram.com/codebestie_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="codebestie_" height="30" width="40" /></a>
-  <!--
-<a href="https://dribbble.com/coderavi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="coderavi" height="30" width="40" /></a>
-<a href="https://www.behance.net/ravikushwah11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="ravikushwah11" height="30" width="40" /></a>
-<a href="https://medium.com/@coderavi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@coderavi" height="30" width="40" /></a>
-  -->
-<a href="https://www.youtube.com/c/codebestie" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="codebestie" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Full%20Stack%20Developer%3BBuilding%20things%20on%20the%20internet" alt="Typing SVG" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## 🤝 Connect with me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=codebestie&show_icons=true&locale=en&layout=compact" alt="codebestie" /></p>
-<!--
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=codebestie&show_icons=true&locale=en" alt="codebestie" /></p>
--->
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=codebestie&show_icons=true&count_private=true&hide_border=true" align="center" /></p>
+<p align="center">
+    
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codebestie)
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=codebestie&" alt="codebestie" /></p>
-
-
-<!---
-codebestie/codebestie is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e96c4c,100:e96c4c&height=100&section=footer" width="100%"/>
+</div>
